@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="zhijeicharu.c">
+    <ClCompile Include="xierpaixu.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
